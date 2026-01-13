@@ -23,11 +23,10 @@ Looking for **Junior / Intern** opportunities in **Web Development / Full-Stack 
 ---
 
 ## Featured projects
-> Replace the placeholders with your real repositories and links.
 
 | Project | Stack | What it does | Links |
 |--------|-------|--------------|------|
-| **<Project 1 name>** | <React / Node / SQL> | <1–2 lines about the goal and key features> | Repo: <https://github.com/<username>/<repo>> · Demo: <link> |
+| **web-parser** | <React / Django / SQL> | <Build a Dockerized web app (Django + PostgreSQL + React + Selenium) that searches Onet.pl> | Repo: <https://github.com/tiktak6828/web-parser> |
 | **<Project 2 name>** | <Node / Express / MongoDB> | <1–2 lines about the goal and key features> | Repo: <https://github.com/<username>/<repo>> |
 | **<Project 3 name>** | <React> | <1–2 lines about the goal and key features> | Repo: <https://github.com/<username>/<repo>> |
 
